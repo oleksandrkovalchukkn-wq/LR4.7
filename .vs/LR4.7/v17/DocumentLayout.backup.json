@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pozzi\\source\\repos\\LR4.7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6F5895E-5EB7-4FC0-8EED-1BF55675742D}|LR4.7\\LR4.7.vcxproj|C:\\Users\\pozzi\\source\\repos\\LR4.7\\LR4.7\\LR4.7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E6F5895E-5EB7-4FC0-8EED-1BF55675742D}|LR4.7\\LR4.7.vcxproj|solutionrelative:LR4.7\\LR4.7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LR4.7.cpp",
+              "DocumentMoniker": "C:\\Users\\pozzi\\source\\repos\\LR4.7\\LR4.7\\LR4.7.cpp",
+              "RelativeDocumentMoniker": "LR4.7\\LR4.7.cpp",
+              "ToolTip": "C:\\Users\\pozzi\\source\\repos\\LR4.7\\LR4.7\\LR4.7.cpp",
+              "RelativeToolTip": "LR4.7\\LR4.7.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAB8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T14:47:32.312Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
